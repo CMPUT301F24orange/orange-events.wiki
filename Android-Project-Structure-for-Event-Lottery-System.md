@@ -54,17 +54,17 @@
 4. NotificationViewModel
    - Handles notification data and operations
 
-## Interface
-1. UserInterface
+## [Repositories](https://medium.com/draftkings-engineering/android-mvvm-and-repositories-in-the-real-world-e54c3582f832)
+1. UserRepository
    - Interfaces with Firestore for user-related operations
 
-2. EventInterfaces
+2. EventRepository
    - Interfaces with Firestore for event-related operations
 
-3. WaitingListInterface
+3. WaitingListRepository
    - Interfaces with Firestore for waiting list operations
 
-4. NotificationInterface
+4. NotificationRepository
    - Interfaces with Firestore for notification operations
 
 ## Services
