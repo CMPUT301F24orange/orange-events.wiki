@@ -1,3 +1,8 @@
+# Meeting Minutes Template:
+
+-[Create Meeting Minutes](https://github.com/CMPUT301F24orange/orange-events/wiki/)
+
+```text
 # Meeting Minutes: [Date]
 
 ## Length: 
@@ -36,3 +41,5 @@
 - Date: [Next meeting date]
 - Time: [Next meeting time]
 - Location: [Meeting location or online platform]
+
+```
