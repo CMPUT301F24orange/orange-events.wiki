@@ -54,27 +54,24 @@
 4. NotificationViewModel
    - Handles notification data and operations
 
-## Repositories
-1. UserRepository
+## Interface
+1. UserInterface
    - Interfaces with Firestore for user-related operations
 
-2. EventRepository
+2. EventInterfaces
    - Interfaces with Firestore for event-related operations
 
-3. WaitingListRepository
+3. WaitingListInterface
    - Interfaces with Firestore for waiting list operations
 
-4. NotificationRepository
+4. NotificationInterface
    - Interfaces with Firestore for notification operations
 
 ## Services
-1. FirebaseAuthService
-   - Handles Firebase Authentication
-
-2. QRCodeService
+1. QRCodeService
    - Generates and validates QR codes
 
-3. NotificationService
+2. NotificationService
    - Manages push notifications
 
 ## Utilities
