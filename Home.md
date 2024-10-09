@@ -6,21 +6,21 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 
 | Name | GitHub Username |
 |------|-----------------|
-| [Member 1] | [@username1] |
-| [Member 2] | [@username2] |
-| [Member 3] | [@username3] |
-| [Member 4] | [@username4] |
+| Graham Flokstra | Greyhamm |
+| Brandon Ramirez |  Brandonr135  |
+| George Yan | GeorgieYan |
+| Viral Bhavsar | viralBhav15 |
+| Radhe Patel | RadhePatel04 |
+| Dhairya | Prajapai |
 
 ## Recent Meetings
 
 - [Meeting 2024-10-08](./meetings/2024-10-08.md)
-- [Meeting 2024-10-01](./meetings/2024-10-01.md)
-- [Meeting 2024-09-24](./meetings/2024-09-24.md)
 
 ## Quick Links
 
-- [Project Repository](https://github.com/team-orange/project-repo)
-- [Task Board](https://github.com/team-orange/project-repo/projects/1)
-- [Issue Tracker](https://github.com/team-orange/project-repo/issues)
+- [Project Repository](https://github.com/CMPUT301F24orange/orange-events)
+- [Task Board](https://github.com/orgs/CMPUT301F24orange/projects/1)
+
 
 ---
