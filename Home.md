@@ -13,7 +13,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 | Radhe Patel | RadhePatel04 |
 | Dhairya | Prajapai |
 
-## Recent Meetings
+## Recent Meetings [Meeting Minutes Template](https://github.com/CMPUT301F24orange/orange-events/wiki/Meeting-Minutes-Template)
 
 - [Meeting 2024-10-08](./meetings/2024-10-08.md)
 
