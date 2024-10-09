@@ -15,7 +15,12 @@
 ## Length: 
 
 ## Attendees
-- [List of attendees]
+Graham Flokstra
+Brandon Ramirez
+George Yan
+Viral Bhavsar
+Radhe Patel
+Dhairya Prajapai
 
 ## Agenda
 1. [Agenda item 1]
