@@ -27,9 +27,9 @@
 - Decisions made: Graham was going to begin creating the wiki page and Brandon was going to finish up the backlog
 - Related GitHub issues/tasks: [#20](https://github.com/CMPUT301F24orange/orange-events/issues/20), [#12](https://github.com/CMPUT301F24orange/orange-events/issues/12)
 
-### [Agenda item 3]
+### CRC card discussion with TA
 - Key points discussed: Discussed CRC cards draft
-- Decisions made: Keep working on it 
+- Decisions made: Keep working on it. Need to add some more details
 - Related GitHub issues/tasks: N/A
 
 ## Action Items
