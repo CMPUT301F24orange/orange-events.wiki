@@ -11,7 +11,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 | George Yan | GeorgieYan |
 | Viral Bhavsar | viralBhav15 |
 | Radhe Patel | RadhePatel04 |
-| Dhairya | Prajapai |
+| Dhairya Prajapai | dhairyap04 |
 
 ## Recent Meetings [Meeting Minutes Template](https://github.com/CMPUT301F24orange/orange-events/wiki/Meeting-Minutes-Template)
 
