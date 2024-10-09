@@ -11,33 +11,31 @@
 - Dhairya Prajapai
 
 ## Agenda
-1. (Agenda item 1)
-2. [Agenda item 2]
-3. [Agenda item 3]
+1. Clarified login page details with TA
+2. Clarified backlog and wiki details with TA
+3. Went over CRC cards with TA
 
 ## Discussion Points
 
-### [Agenda item 1]
-- Key points discussed
-- Decisions made
-- Related GitHub issues/tasks: '[#IssueNum](link)'
+### Clarify Project Details with TA
+- Login page does not need authorization
+- Decisions made: Currently looking to have to users enter full name and select which group they are apart of on login page
+- Related GitHub issues/tasks: [#13](https://github.com/CMPUT301F24orange/orange-events/issues/13)
 
-### [Agenda item 2]
-- Key points discussed
-- Decisions made
-- Related GitHub issues/tasks: '[#IssueNum](link)'
+### Clarified backlog and wiki details with TA
+- Key points discussed: What needs to be put into the backlog exactly also found out we need to create a wiki page to house our project development information
+- Decisions made: Graham was going to begin creating the wiki page and Brandon was going to finish up the backlog
+- Related GitHub issues/tasks: [#20](https://github.com/CMPUT301F24orange/orange-events/issues/20), [#12](https://github.com/CMPUT301F24orange/orange-events/issues/12)
 
 ### [Agenda item 3]
-- Key points discussed
-- Decisions made
-- Related GitHub issues/tasks: '[#IssueNum](link)'
+- Key points discussed: Discussed CRC cards draft
+- Decisions made: Keep working on it 
+- Related GitHub issues/tasks: N/A
 
 ## Action Items
-- [ ] [Action item 1] - Assigned to: [Name]
-- [ ] [Action item 2] - Assigned to: [Name]
-- [ ] [Action item 3] - Assigned to: [Name]
+- [ ] [Create Wiki Page](https://github.com/CMPUT301F24orange/orange-events/issues/20) - Assigned to: Graham Flokstra
+- [ ] [Complete Backlog for Each User Story](https://github.com/CMPUT301F24orange/orange-events/issues/12) - Assigned to: Brandon Ramirez
+- [ ] [Complete UI Mockup](https://github.com/CMPUT301F24orange/orange-events/issues/13) - Assigned to: Radhe and Dhairya
 
 ## Next Meeting
-- Date: [Next meeting date]
-- Time: [Next meeting time]
-- Location: [Meeting location or online platform]
+- N/A
