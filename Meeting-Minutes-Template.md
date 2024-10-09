@@ -15,17 +15,17 @@
 ### [Agenda item 1]
 - Key points discussed
 - Decisions made
-- Related GitHub issues/tasks: [#123](https://github.com/team-orange/project-repo/issues/123)
+- Related GitHub issues/tasks: '[#IssueNum](link)'
 
 ### [Agenda item 2]
 - Key points discussed
 - Decisions made
-- Related GitHub issues/tasks: [#456](https://github.com/team-orange/project-repo/issues/456)
+- Related GitHub issues/tasks: '[#IssueNum](link)'
 
 ### [Agenda item 3]
 - Key points discussed
 - Decisions made
-- Related GitHub issues/tasks: [#789](https://github.com/team-orange/project-repo/issues/789)
+- Related GitHub issues/tasks: '[#IssueNum](link)'
 
 ## Action Items
 - [ ] [Action item 1] - Assigned to: [Name]
