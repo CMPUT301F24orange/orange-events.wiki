@@ -11,4 +11,4 @@
 
 ---
 ### Project Resources
-
+[Project Code Structure](https://github.com/CMPUT301F24orange/orange-events/wiki/Android-Project-Structure-for-Event-Lottery-System)
