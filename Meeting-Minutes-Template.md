@@ -1,6 +1,13 @@
 # Meeting Minutes Template:
 
--[Create Meeting Minutes](https://github.com/CMPUT301F24orange/orange-events/wiki/)
+## How to Use This Template
+1. Copy the entire template below.
+2. [Create a new wiki page for your meeting minutes](https://github.com/CMPUT301F24orange/orange-events/wiki/_new).
+3. Paste it into your new page.
+4. Fill in the details specific to your meeting.
+5. Remember to update the date in the title and all relevant sections.
+
+
 
 ```text
 # Meeting Minutes: [Date]
