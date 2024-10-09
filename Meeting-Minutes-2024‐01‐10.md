@@ -36,7 +36,7 @@
 - [ ] [Create Wiki Page](https://github.com/CMPUT301F24orange/orange-events/issues/20) - Assigned to: Graham Flokstra
 - [ ] [Complete Backlog for Each User Story](https://github.com/CMPUT301F24orange/orange-events/issues/12) - Assigned to: Brandon Ramirez
 - [ ] [Complete UI Mockup](https://github.com/CMPUT301F24orange/orange-events/issues/13) - Assigned to: Radhe and Dhairya
-- [ ] [Complete CRC Mockup] - Assigned to:  Georgie Yan and Viral Bhav
+- [ ] Complete CRC Mockup - Assigned to:  Georgie Yan and Viral Bhav
 
 ## Next Meeting
 - N/A
