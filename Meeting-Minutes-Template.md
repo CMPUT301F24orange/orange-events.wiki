@@ -5,7 +5,8 @@
 2. [Create a new wiki page for your meeting minutes](https://github.com/CMPUT301F24orange/orange-events/wiki/_new).
 3. Paste it into your new page.
 4. Fill in the details specific to your meeting.
-5. Remember to update the date in the title and all relevant sections.
+5. Remember to update the date in the title and all relevant sections (ie. Home Page and Sidebar
+
 
 
 
