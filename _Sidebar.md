@@ -1,6 +1,4 @@
 
-*Sidebar content:*
-
 ### Meeting Archives
 
 - [October 2024](./meetings/archive-2024-10.md)
