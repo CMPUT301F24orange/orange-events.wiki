@@ -11,7 +11,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 | George Yan | [GeorgieYan](https://github.com/orgs/CMPUT301F24orange/projects/1/views/2?sliceBy%5BcolumnId%5D=Assignees&sliceBy%5Bvalue%5D=GeorgieYan) |
 | Viral Bhavsar | [viralBhav15](https://github.com/orgs/CMPUT301F24orange/projects/1/views/2?sliceBy%5BcolumnId%5D=Assignees&sliceBy%5Bvalue%5D=viralBhav15) |
 | Radhe Patel | [RadhePatel04](https://github.com/orgs/CMPUT301F24orange/projects/1/views/2?sliceBy%5BcolumnId%5D=Assignees&sliceBy%5Bvalue%5D=RadhePatel04) |
-| Dhairya Prajapai | [dhairyap04](https://github.com/orgs/CMPUT301F24orange/projects/1/views/2?sliceBy%5BcolumnId%5D=Assignees&sliceBy%5Bvalue%5D=dhairyap04) |
+| Dhairya Prajapati | [dhairyap04](https://github.com/orgs/CMPUT301F24orange/projects/1/views/2?sliceBy%5BcolumnId%5D=Assignees&sliceBy%5Bvalue%5D=dhairyap04) |
 
 ## Recent Meetings 
 
