@@ -1,0 +1,1 @@
+[UI mockup](https://github.com/CMPUT301F24orange/orange-events/blob/main/doc/UI%20Mockup.pdf)
