@@ -16,7 +16,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 ## Recent Meetings 
 
 - [Meeting 2024-10-08](./meetings/2024-10-08.md)
-
+- [Meeting 2024-10-10](https://github.com/CMPUT301F24orange/orange-events/wiki/Meeting-2024%E2%80%9010%E2%80%9010)
 ## Quick Links
 
 - [Project Repository](https://github.com/CMPUT301F24orange/orange-events)
