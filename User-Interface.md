@@ -1,7 +1,7 @@
 UI Mockups
-![UI Mockup](https://github.com/user-attachments/assets/5a37051b-3cce-47ad-83ed-eb9c16bde7c4)
+![UI Mockup]()
 Entrnt Storyboard
-![Entrant Storyboard](https://github.com/user-attachments/assets/2e59c1fe-8157-41e9-bec6-18748758c70c)
+![Entrant Storyboard](https://github.com/CMPUT301F24orange/orange-events/blob/RadheP/doc/User%20Interface/UI%20Mockup-1_00001.svg)
 Organizer View Storyboard
 ![Organizer Storyboard](https://github.com/user-attachments/assets/07679167-fd12-47c9-8a70-4e08bc4da73a)
 Admin View Storyboard
