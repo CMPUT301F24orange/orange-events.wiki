@@ -25,5 +25,6 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 - [Task Board](https://github.com/orgs/CMPUT301F24orange/projects/1)
 - [User Interface Mockups](https://github.com/CMPUT301F24orange/orange-events/wiki/User-Interface)
 
-
+## Project Part 2 Deliverables
+- [User Interface Mockups](https://github.com/CMPUT301F24orange/orange-events/wiki/User-Interface)
 ---
