@@ -13,12 +13,13 @@
 ## Organizer
 | Responsibilities | Collaborations |
 |------------------|----------------|
-|Creates and manages events(Facilities)|Event|
+|Creates and manages events|Event|
 |Generates QR code and stores hash data|Lottery System|
 |Sends Notification to entrants|NotificationService|
 |Lottery Management to select entrants|QRCodeManager|
 |Manages and replaces entrants|WaitingList|
 |Manages WaitList|ImageManager|
+|Creates and manages facilities||
 
 ## Administrator
 | Responsibilities | Collaborations |
