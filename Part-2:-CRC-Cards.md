@@ -100,6 +100,7 @@
 
 ## Location
 |Responsibilities | Collaborations |
+|-----------------|----------------|
 |Store user's geolocation data | Event|
 |Verify geolocation for event sign-up | Entrant |
 | Location-based notification | Organizer |
