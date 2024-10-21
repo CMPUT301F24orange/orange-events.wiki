@@ -97,3 +97,10 @@
 |Maintains facility data for events|Administrator|
 |Allows administrators to remove facilities that violate policies|Event|
 ||Organizer|
+
+## Location
+|Responsibilities | Collaborations |
+|Store user's geolocation data | Event|
+|Verify geolocation for event sign-up | Entrant |
+| Location-based notification | Organizer |
+|Allow organizers to view the location of entrants| Notification System |
