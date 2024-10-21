@@ -40,6 +40,7 @@
 |Updates and stores event posters|QRCodeManager|
 |Maintians event details (Description, Location, Registration Period, and Capacity)|ImageManager|
 |Handles capacity limits for events|NotificationService|
+|Maintains a waitlist||
 
 ## WaitingList
 | Responsibilities | Collaborations |
