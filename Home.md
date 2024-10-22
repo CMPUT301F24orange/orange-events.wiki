@@ -22,7 +22,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 
 ## Weekly Sprints
 - [Oct 15 - Oct 22 Sprint](https://github.com/CMPUT301F24orange/orange-events/wiki/Oct-15-%E2%80%90-Oct-22-Sprint)
-- [Oct 22 - Oct 29 Sprint]()
+- [Oct 22 - Oct 29 Sprint](https://github.com/CMPUT301F24orange/orange-events/wiki/Oct-22-%E2%80%90-Oct-29-Sprint)
 
 ## Quick Links
 
