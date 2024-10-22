@@ -20,6 +20,8 @@ Apply Part 2 feedback on CRC cards - Viral
 
 UML diagrams - Viral
 
+Apply Part 2 feedback on Backlog - Dhairya
+
 
 
 
