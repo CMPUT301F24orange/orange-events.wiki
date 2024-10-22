@@ -20,6 +20,9 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 - [Meeting 2024-10-15](https://github.com/CMPUT301F24orange/orange-events/wiki/Meeting-2024%E2%80%9010%E2%80%9015)
 - [Meeting 2024-10-18](https://github.com/CMPUT301F24orange/orange-events/wiki/Meeting-2024%E2%80%9010%E2%80%9018)
 
+## Weekly Sprints
+- 
+
 ## Quick Links
 
 - [Project Repository](https://github.com/CMPUT301F24orange/orange-events)
