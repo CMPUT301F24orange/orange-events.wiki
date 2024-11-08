@@ -1,1 +1,1 @@
-[Javadoc]()
+[Javadoc](https://github.com/CMPUT301F24orange/orange-events/blob/main/javadoc/release/index.html)
