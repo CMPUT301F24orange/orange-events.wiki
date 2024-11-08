@@ -41,7 +41,7 @@ Organizer Stories:
 
 - US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list
     
--US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants   
+- US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants   
   
 - US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
  
