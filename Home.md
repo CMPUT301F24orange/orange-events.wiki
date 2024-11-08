@@ -41,7 +41,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 - [User Stories For Part 3](https://github.com/CMPUT301F24orange/orange-events/wiki/Project-Part-2-User-Stories)
 
 ## Project Part 3 Deliverables
-- [UML class diagrams](https://github.com/CMPUT301F24orange/orange-events/blob/Viral/doc/UML%20Part%203/UML%20Diagram.svg)
+- [UML class diagrams](https://github.com/CMPUT301F24orange/orange-events/blob/Viral/doc/UML%20Part%203/UML_Diagram_Part3.svg)
 - [User Interface Mockups](https://github.com/CMPUT301F24orange/orange-events/wiki/User-interface-Part-3)
 ---
 
