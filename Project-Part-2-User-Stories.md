@@ -54,4 +54,3 @@ US 03.04.01 As an administrator, I want to be able to browse events.
   
 US 03.05.01 As an administrator, I want to be able to browse profiles.  
   
-US 03.06.01 As an administrator, I want to be able to browse images.  
