@@ -69,3 +69,41 @@
 
 ![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/UI%20Mockups/Geolocation.png)
 
+
+**Entrant Storyboard**  
+
+ 
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Entrant%20Storyboards/Entrant%20Storyboard.png)
+
+
+**Organizer Storyboard**    
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%201.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%202.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%203.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%204.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%205.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%206.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%207.png)
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Organizer%20Storyboards/Organizer%20Storyboard%208.png)
+
+
+**Admin Storyboard**    
+
+
+![](https://github.com/CMPUT301F24orange/orange-events/blob/GeoNotif/doc/User%20Interface%20Part%204/Admin%20Stroyboards/Admin%20Storyboard.png)   
