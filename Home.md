@@ -50,7 +50,7 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 
 ## Project Part 4 Deliverables
 - [User Stories for Part 4](https://github.com/CMPUT301F24orange/orange-events/wiki/Project-Part-4-User-Stories-Checkpoint)
-- [User Interface Mockups]()
+- [User Interface Mockups](https://github.com/CMPUT301F24orange/orange-events/wiki/User-Interface-Part-4)
 - [UML Class Diagrams]()
 - [Javadocs]()
 ---
