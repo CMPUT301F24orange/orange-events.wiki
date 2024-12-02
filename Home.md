@@ -53,6 +53,6 @@ Welcome to the Team Orange Wiki! This is the central hub for our software app de
 - [User Stories for Part 4](https://github.com/CMPUT301F24orange/orange-events/wiki/Project-Part-4-User-Stories-Checkpoint)
 - [User Interface Mockups](https://github.com/CMPUT301F24orange/orange-events/wiki/User-Interface-Part-4)
 - [UML Class Diagrams](https://github.com/CMPUT301F24orange/orange-events/blob/Viral/doc/UML_Part_4/Orange_UML.drawio.svg)
-- [Javadocs]()
+- [Javadocs](https://github.com/CMPUT301F24orange/orange-events/blob/main/javadoc/release/index.html)
 ---
 
